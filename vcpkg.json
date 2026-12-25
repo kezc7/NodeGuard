@@ -1,0 +1,11 @@
+{
+  "name": "nodeguard",
+  "version-semver": "1.0.0",
+  "description": "Lossless, self-verifying multi-runtime NiNode::GetObjectByName scene-graph lookup accelerator for Skyrim SE/AE/VR",
+  "license": "GPL-3.0-or-later",
+  "dependencies": [
+    "commonlibsse-ng",
+    "spdlog",
+    "catch2"
+  ]
+}
